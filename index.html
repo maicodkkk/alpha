@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AlphaVision</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+
+body{
+font-family:'Poppins',sans-serif;
+color:white;
+background:black;
+}
+
+/* TELA DE ENTRADA */
+#intro{
+position:fixed;
+width:100%;
+height:100%;
+background:black;
+display:flex;
+justify-content:center;
+align-items:center;
+flex-direction:column;
+z-index:999;
+animation:fadeOut 1s ease forwards;
+animation-delay:3s;
+}
+
+#intro h1{
+font-size:45px;
+color:#00aaff;
+}
+
+.loader{
+margin-top:20px;
+border:5px solid #222;
+border-top:5px solid #00aaff;
+border-radius:50%;
+width:40px;
+height:40px;
+animation:spin 1s linear infinite;
+}
+
+@keyframes spin{
+0%{transform:rotate(0deg);}
+100%{transform:rotate(360deg);}
+}
+
+@keyframes fadeOut{
+to{
+opacity:0;
+visibility:hidden;
+}
+}
+
+/* FUNDO */
+.bg{
+position:fixed;
+width:100%;
+height:100%;
+object-fit:cover;
+opacity:0.15;
+z-index:-1;
+}
+
+/* HEADER */
+header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 40px;
+background:rgba(0,0,0,0.6);
+backdrop-filter:blur(10px);
+}
+
+.logo{
+width:120px;
+height:120px;
+object-fit:cover;
+border-radius:50%;
+border:2px solid #00aaff;
+filter:drop-shadow(0 0 15px #00aaff);
+}
+
+/* NAV */
+nav a{
+margin:0 15px;
+text-decoration:none;
+color:#aaa;
+font-weight:500;
+}
+
+nav a:hover{
+color:#00aaff;
+}
+
+/* SEÇÕES */
+section{
+max-width:1100px;
+margin:auto;
+padding:60px 20px;
+}
+
+.card{
+background:rgba(255,255,255,0.05);
+padding:30px;
+border-radius:15px;
+margin-bottom:20px;
+backdrop-filter:blur(10px);
+transition:0.3s;
+}
+
+.card:hover{
+transform:scale(1.02);
+box-shadow:0 0 20px #00aaff44;
+}
+
+h2{
+color:#00aaff;
+margin-bottom:10px;
+}
+
+ul{padding-left:20px;}
+li{margin:5px 0;}
+
+/* FOOTER */
+footer{
+text-align:center;
+padding:20px;
+background:#000;
+margin-top:30px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- TELA INICIAL -->
+<div id="intro">
+<h1>Seja bem-vindo</h1>
+<p>AlphaVision</p>
+<div class="loader"></div>
+</div>
+
+<!-- FUNDO -->
+<img src="fundo.jpg" class="bg">
+
+<header>
+<img src="logo.jpg" class="logo">
+
+<nav>
+<a href="#sobre">Sobre</a>
+<a href="#seguranca">Segurança</a>
+<a href="#tecnologia">Tecnologia</a>
+<a href="#inovacao">Inovação</a>
+<a href="#contato">Contato</a>
+</nav>
+</header>
+
+<section id="sobre">
+<div class="card">
+<h2>Sobre a AlphaVision</h2>
+<p>A AlphaVision é uma empresa inovadora focada no desenvolvimento de veículos autônomos com inteligência artificial.</p>
+<p>Nosso objetivo é criar soluções que aumentem a segurança no trânsito e reduzam erros humanos.</p>
+</div>
+</section>
+
+<section id="seguranca">
+<div class="card">
+<h2>Sistemas de Segurança</h2>
+<ul>
+<li>Frenagem automática</li>
+<li>Detecção de pedestres</li>
+<li>Prevenção de colisões</li>
+<li>Monitoramento 360°</li>
+<li>Alertas inteligentes</li>
+</ul>
+</div>
+</section>
+
+<section id="tecnologia">
+<div class="card">
+<h2>Tecnologia</h2>
+<ul>
+<li>Inteligência Artificial</li>
+<li>Machine Learning</li>
+<li>Sensores LiDAR</li>
+<li>Câmeras inteligentes</li>
+<li>GPS avançado</li>
+</ul>
+</div>
+</section>
+
+<section id="inovacao">
+<div class="card">
+<h2>Inovação</h2>
+<p>Estamos criando o futuro da mobilidade urbana com veículos totalmente autônomos.</p>
+<p>Nosso foco é reduzir acidentes e transformar cidades em ambientes inteligentes.</p>
+</div>
+</section>
+
+<section id="contato">
+<div class="card">
+<h2>Contato</h2>
+<p>Email: alphavisiontechh@gmail.com</p>
+<p>Instagram: @alphavision.tech</p>
+<p>Desenvolvedores: Maicon & Anelize</p>
+</div>
+</section>
+
+<footer>
+<p>Projeto Escolar - AlphaVision 🚗</p>
+</footer>
+
+<script>
+setTimeout(() => {
+document.getElementById("intro").style.display = "none";
+}, 3000);
+</script>
+
+</body>
+</html>
